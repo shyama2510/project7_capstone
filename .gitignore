@@ -1,0 +1,33 @@
+# Local .terraform folder (created by terraform init)
+
+.terraform/
+
+
+
+# Terraform state files (contain sensitive info about your infrastructure)
+
+*.tfstate
+
+*.tfstate.backup
+
+
+
+# Variables file (often contains secrets/passwords)
+
+*.tfvars
+
+*.tfvars.json
+
+
+
+# Crash logs
+
+crash.log
+
+
+
+# Ignore terraform.rc and terraform.rc files
+
+terraform.rc
+
+.terraformrc
